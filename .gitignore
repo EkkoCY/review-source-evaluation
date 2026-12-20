@@ -1,0 +1,22 @@
+# Raw review data must never be committed (personal information, usage terms)
+data/*
+!data/.gitkeep
+*.jsonl
+*.csv
+*.db
+*.sqlite*
+
+# Credentials and local config
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

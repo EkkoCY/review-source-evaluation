@@ -1,0 +1,110 @@
+{
+  "platform": "steam",
+  "endpoint": "IUserReviewsService/GetAppReviews/v1",
+  "appid": 105600,
+  "language": "english",
+  "requested_pages": 5,
+  "run_a": {
+    "stop_reason": "max_pages",
+    "pages": [
+      {
+        "status": 200,
+        "latency_s": 0.493,
+        "error": null,
+        "page": 1,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.609,
+        "error": null,
+        "page": 2,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.712,
+        "error": null,
+        "page": 3,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.609,
+        "error": null,
+        "page": 4,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.567,
+        "error": null,
+        "page": 5,
+        "returned": 100
+      }
+    ]
+  },
+  "run_b": {
+    "stop_reason": "max_pages"
+  },
+  "quality": {
+    "records": 500,
+    "id_present_pct": 100.0,
+    "unique_ids": 500,
+    "duplicate_ids_within_run": 0,
+    "timestamp_valid_pct": 100.0,
+    "timestamp_order_consistent_with_sort": true,
+    "oldest_ts": "2026-12-13T18:35:51+00:00",
+    "newest_ts": "2026-12-20T01:18:39+00:00",
+    "empty_text_pct": 0.0,
+    "short_text_lt_20_chars_pct": 40.6,
+    "text_length_chars": {
+      "min": 1,
+      "p25": 10,
+      "median": 28,
+      "p75": 83,
+      "p95": 474,
+      "max": 2529,
+      "mean": 104.2
+    },
+    "rating_distribution": {
+      "False": 24,
+      "True": 476
+    },
+    "field_fill_pct": {
+      "recommendationid": 100.0,
+      "review": 100.0,
+      "timestamp_created": 100.0,
+      "timestamp_updated": 100.0,
+      "voted_up": 100.0,
+      "votes_up": 100.0,
+      "votes_funny": 100.0,
+      "weighted_vote_score": 100.0,
+      "comment_count": 100.0,
+      "language": 100.0,
+      "steam_purchase": 100.0,
+      "received_for_free": 100.0,
+      "written_during_early_access": 100.0,
+      "author_num_reviews": 100.0,
+      "author_playtime_forever": 100.0,
+      "author_playtime_at_review": 100.0,
+      "author_last_played": 100.0
+    }
+  },
+  "repeatability": {
+    "run_a_count": 500,
+    "run_b_count": 500,
+    "overlap": 500,
+    "overlap_pct_of_smaller": 100.0,
+    "only_in_a": 0,
+    "only_in_b": 0
+  },
+  "rate_limit_429_count": 0,
+  "label": "Terraria",
+  "category": "mid volume, long history",
+  "environment": {
+    "run_at_utc": "2026-12-20T02:21:31+00:00",
+    "python": "3.14.7",
+    "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "steam": {
+    "pages_per_app": 5,
+    "delay_s": 1.0,
+    "apps": [
+      {"appid": 730, "name": "Counter-Strike 2", "category": "very high volume, multilingual"},
+      {"appid": 1245620, "name": "Elden Ring", "category": "high volume"},
+      {"appid": 105600, "name": "Terraria", "category": "mid volume, long history"}
+    ]
+  },
+  "google_play": {
+    "pages_per_app": 5,
+    "delay_s": 1.5,
+    "apps": [
+      {"app_id": "com.chase.sig.android", "name": "Chase Mobile", "category": "financial services"},
+      {"app_id": "com.duolingo", "name": "Duolingo", "category": "education"},
+      {"app_id": "com.ubercab", "name": "Uber", "category": "transportation"},
+      {"app_id": "com.booking", "name": "Booking.com", "category": "travel"},
+      {"app_id": "com.amazon.mShop.android.shopping", "name": "Amazon Shopping", "category": "retail"}
+    ]
+  }
+}

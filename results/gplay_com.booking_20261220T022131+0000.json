@@ -1,0 +1,100 @@
+{
+  "platform": "google_play",
+  "library": "google-play-scraper",
+  "app_id": "com.booking",
+  "lang": "en",
+  "country": "us",
+  "requested_pages": 5,
+  "run_a": {
+    "stop_reason": "max_pages",
+    "pages": [
+      {
+        "page": 1,
+        "error": null,
+        "latency_s": 0.367,
+        "returned": 200
+      },
+      {
+        "page": 2,
+        "error": null,
+        "latency_s": 0.282,
+        "returned": 200
+      },
+      {
+        "page": 3,
+        "error": null,
+        "latency_s": 0.385,
+        "returned": 200
+      },
+      {
+        "page": 4,
+        "error": null,
+        "latency_s": 0.3,
+        "returned": 200
+      },
+      {
+        "page": 5,
+        "error": null,
+        "latency_s": 0.357,
+        "returned": 200
+      }
+    ]
+  },
+  "run_b": {
+    "stop_reason": "max_pages"
+  },
+  "quality": {
+    "records": 1000,
+    "id_present_pct": 100.0,
+    "unique_ids": 1000,
+    "duplicate_ids_within_run": 0,
+    "timestamp_valid_pct": 100.0,
+    "timestamp_order_consistent_with_sort": true,
+    "oldest_ts": "2026-11-17T04:58:10+00:00",
+    "newest_ts": "2026-12-19T02:03:05+00:00",
+    "empty_text_pct": 0.0,
+    "short_text_lt_20_chars_pct": 38.8,
+    "text_length_chars": {
+      "min": 1,
+      "p25": 11,
+      "median": 29,
+      "p75": 99,
+      "p95": 408,
+      "max": 500,
+      "mean": 84.8
+    },
+    "rating_distribution": {
+      "1": 258,
+      "2": 28,
+      "3": 29,
+      "4": 77,
+      "5": 608
+    },
+    "field_fill_pct": {
+      "reviewId": 100.0,
+      "content": 100.0,
+      "score": 100.0,
+      "thumbsUpCount": 100.0,
+      "reviewCreatedVersion": 87.9,
+      "appVersion": 87.9,
+      "at": 100.0,
+      "replyContent": 97.9,
+      "repliedAt": 97.9
+    }
+  },
+  "repeatability": {
+    "run_a_count": 1000,
+    "run_b_count": 1000,
+    "overlap": 1000,
+    "overlap_pct_of_smaller": 100.0,
+    "only_in_a": 0,
+    "only_in_b": 0
+  },
+  "label": "Booking.com",
+  "category": "travel",
+  "environment": {
+    "run_at_utc": "2026-12-20T02:21:31+00:00",
+    "python": "3.14.7",
+    "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}

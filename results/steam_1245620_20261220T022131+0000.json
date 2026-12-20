@@ -1,0 +1,110 @@
+{
+  "platform": "steam",
+  "endpoint": "IUserReviewsService/GetAppReviews/v1",
+  "appid": 1245620,
+  "language": "english",
+  "requested_pages": 5,
+  "run_a": {
+    "stop_reason": "max_pages",
+    "pages": [
+      {
+        "status": 200,
+        "latency_s": 0.76,
+        "error": null,
+        "page": 1,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 1.025,
+        "error": null,
+        "page": 2,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.758,
+        "error": null,
+        "page": 3,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.471,
+        "error": null,
+        "page": 4,
+        "returned": 100
+      },
+      {
+        "status": 200,
+        "latency_s": 0.605,
+        "error": null,
+        "page": 5,
+        "returned": 100
+      }
+    ]
+  },
+  "run_b": {
+    "stop_reason": "max_pages"
+  },
+  "quality": {
+    "records": 500,
+    "id_present_pct": 100.0,
+    "unique_ids": 500,
+    "duplicate_ids_within_run": 0,
+    "timestamp_valid_pct": 100.0,
+    "timestamp_order_consistent_with_sort": true,
+    "oldest_ts": "2026-12-12T17:19:04+00:00",
+    "newest_ts": "2026-12-20T02:11:33+00:00",
+    "empty_text_pct": 0.6,
+    "short_text_lt_20_chars_pct": 35.8,
+    "text_length_chars": {
+      "min": 0,
+      "p25": 12,
+      "median": 34,
+      "p75": 100,
+      "p95": 463,
+      "max": 5905,
+      "mean": 143.4
+    },
+    "rating_distribution": {
+      "False": 39,
+      "True": 461
+    },
+    "field_fill_pct": {
+      "recommendationid": 100.0,
+      "review": 99.6,
+      "timestamp_created": 100.0,
+      "timestamp_updated": 100.0,
+      "voted_up": 100.0,
+      "votes_up": 100.0,
+      "votes_funny": 100.0,
+      "weighted_vote_score": 100.0,
+      "comment_count": 100.0,
+      "language": 100.0,
+      "steam_purchase": 100.0,
+      "received_for_free": 100.0,
+      "written_during_early_access": 100.0,
+      "author_num_reviews": 100.0,
+      "author_playtime_forever": 100.0,
+      "author_playtime_at_review": 100.0,
+      "author_last_played": 100.0
+    }
+  },
+  "repeatability": {
+    "run_a_count": 500,
+    "run_b_count": 500,
+    "overlap": 500,
+    "overlap_pct_of_smaller": 100.0,
+    "only_in_a": 0,
+    "only_in_b": 0
+  },
+  "rate_limit_429_count": 0,
+  "label": "Elden Ring",
+  "category": "high volume",
+  "environment": {
+    "run_at_utc": "2026-12-20T02:21:31+00:00",
+    "python": "3.14.7",
+    "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}
