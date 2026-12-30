@@ -1,0 +1,37 @@
+{
+  "_comment": "Milestone 2 collection plan. Target: 5 deep apps x 10 pages + 16 apps x 3 pages, 200 reviews/page = 19,600 reviews.",
+  "lang": "en",
+  "country": "us",
+  "per_page": 200,
+  "delay_s": 2.0,
+  "balanced_n_per_app": 600,
+  "apps": [
+    {"app_id": "com.chase.sig.android", "name": "Chase Mobile", "category": "financial services", "pages": 10},
+    {"app_id": "com.duolingo", "name": "Duolingo", "category": "education", "pages": 10},
+    {"app_id": "com.ubercab", "name": "Uber", "category": "transportation", "pages": 10},
+    {"app_id": "com.booking", "name": "Booking.com", "category": "travel", "pages": 10},
+    {"app_id": "com.amazon.mShop.android.shopping", "name": "Amazon Shopping", "category": "retail", "pages": 10},
+    {"app_id": "com.paypal.android.p2pmobile", "name": "PayPal", "category": "financial services", "pages": 3},
+    {"app_id": "org.khanacademy.android", "name": "Khan Academy", "category": "education", "pages": 3},
+    {"app_id": "org.coursera.android", "name": "Coursera", "category": "education", "pages": 3},
+    {"app_id": "me.lyft.android", "name": "Lyft", "category": "transportation", "pages": 3},
+    {"app_id": "com.airbnb.android", "name": "Airbnb", "category": "travel", "pages": 3},
+    {"app_id": "com.walmart.android", "name": "Walmart", "category": "retail", "pages": 3},
+    {"app_id": "com.ebay.mobile", "name": "eBay", "category": "retail", "pages": 3},
+    {"app_id": "com.dd.doordash", "name": "DoorDash", "category": "food delivery", "pages": 3},
+    {"app_id": "com.ubercab.eats", "name": "Uber Eats", "category": "food delivery", "pages": 3},
+    {"app_id": "com.spotify.music", "name": "Spotify", "category": "entertainment", "pages": 3},
+    {"app_id": "com.netflix.mediaclient", "name": "Netflix", "category": "entertainment", "pages": 3},
+    {"app_id": "com.whatsapp", "name": "WhatsApp", "category": "social and messaging", "pages": 3},
+    {"app_id": "com.instagram.android", "name": "Instagram", "category": "social and messaging", "pages": 3},
+    {"app_id": "com.myfitnesspal.android", "name": "MyFitnessPal", "category": "health and fitness", "pages": 3},
+    {"app_id": "com.Slack", "name": "Slack", "category": "productivity", "pages": 3},
+    {"app_id": "us.zoom.videomeetings", "name": "Zoom", "category": "productivity", "pages": 3}
+  ],
+  "language_probe": {
+    "_comment": "The lang parameter affects which reviews come back, so the main sample cannot describe language mix by itself. Stored and reported separately from the main sample.",
+    "app_ids": ["com.duolingo", "com.booking", "com.spotify.music"],
+    "langs": ["es", "pt", "de", "hi"],
+    "pages": 1
+  }
+}

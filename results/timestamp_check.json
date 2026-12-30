@@ -1,0 +1,125 @@
+{
+  "zones": {
+    "UTC": {
+      "winter": {
+        "library_value": "2026-12-20 10:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1797760800.0,
+        "epoch_after_saving_as_text": 1797760800.0,
+        "text_read_as_utc": 1797760800.0,
+        "raw_epoch_to_utc": "2026-12-20T10:00:00+00:00"
+      },
+      "summer": {
+        "library_value": "2026-07-01 10:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1782900000.0,
+        "epoch_after_saving_as_text": 1782900000.0,
+        "text_read_as_utc": 1782900000.0,
+        "raw_epoch_to_utc": "2026-07-01T10:00:00+00:00"
+      },
+      "dst_first_0130": {
+        "library_value": "2026-11-01 05:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793511000.0,
+        "epoch_after_saving_as_text": 1793511000.0,
+        "text_read_as_utc": 1793511000.0,
+        "raw_epoch_to_utc": "2026-11-01T05:30:00+00:00"
+      },
+      "dst_second_0130": {
+        "library_value": "2026-11-01 06:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793514600.0,
+        "epoch_after_saving_as_text": 1793514600.0,
+        "text_read_as_utc": 1793514600.0,
+        "raw_epoch_to_utc": "2026-11-01T06:30:00+00:00"
+      }
+    },
+    "America/New_York": {
+      "winter": {
+        "library_value": "2026-12-20 05:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1797760800.0,
+        "epoch_after_saving_as_text": 1797760800.0,
+        "text_read_as_utc": 1797742800.0,
+        "raw_epoch_to_utc": "2026-12-20T10:00:00+00:00"
+      },
+      "summer": {
+        "library_value": "2026-07-01 06:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1782900000.0,
+        "epoch_after_saving_as_text": 1782900000.0,
+        "text_read_as_utc": 1782885600.0,
+        "raw_epoch_to_utc": "2026-07-01T10:00:00+00:00"
+      },
+      "dst_first_0130": {
+        "library_value": "2026-11-01 01:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793511000.0,
+        "epoch_after_saving_as_text": 1793511000.0,
+        "text_read_as_utc": 1793496600.0,
+        "raw_epoch_to_utc": "2026-11-01T05:30:00+00:00"
+      },
+      "dst_second_0130": {
+        "library_value": "2026-11-01 01:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793514600.0,
+        "epoch_after_saving_as_text": 1793511000.0,
+        "text_read_as_utc": 1793496600.0,
+        "raw_epoch_to_utc": "2026-11-01T06:30:00+00:00"
+      }
+    },
+    "Asia/Shanghai": {
+      "winter": {
+        "library_value": "2026-12-20 18:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1797760800.0,
+        "epoch_after_saving_as_text": 1797760800.0,
+        "text_read_as_utc": 1797789600.0,
+        "raw_epoch_to_utc": "2026-12-20T10:00:00+00:00"
+      },
+      "summer": {
+        "library_value": "2026-07-01 18:00:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1782900000.0,
+        "epoch_after_saving_as_text": 1782900000.0,
+        "text_read_as_utc": 1782928800.0,
+        "raw_epoch_to_utc": "2026-07-01T10:00:00+00:00"
+      },
+      "dst_first_0130": {
+        "library_value": "2026-11-01 13:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793511000.0,
+        "epoch_after_saving_as_text": 1793511000.0,
+        "text_read_as_utc": 1793539800.0,
+        "raw_epoch_to_utc": "2026-11-01T05:30:00+00:00"
+      },
+      "dst_second_0130": {
+        "library_value": "2026-11-01 14:30:00",
+        "tzinfo": "None",
+        "same_process_epoch": 1793514600.0,
+        "epoch_after_saving_as_text": 1793514600.0,
+        "text_read_as_utc": 1793543400.0,
+        "raw_epoch_to_utc": "2026-11-01T06:30:00+00:00"
+      }
+    }
+  },
+  "checks": {
+    "library_datetime_is_naive": true,
+    "library_text_identical_across_zones": false,
+    "in_process_timestamp_call_correct": true,
+    "saved_text_reparsed_same_zone_wrong": [
+      "America/New_York/dst_second_0130"
+    ],
+    "saved_text_read_as_utc_wrong_hours": {
+      "America/New_York/winter": -5.0,
+      "America/New_York/summer": -4.0,
+      "America/New_York/dst_first_0130": -4.0,
+      "America/New_York/dst_second_0130": -5.0,
+      "Asia/Shanghai/winter": 8.0,
+      "Asia/Shanghai/summer": 8.0,
+      "Asia/Shanghai/dst_first_0130": 8.0,
+      "Asia/Shanghai/dst_second_0130": 8.0
+    },
+    "raw_epoch_to_utc_identical_across_zones": true
+  }
+}

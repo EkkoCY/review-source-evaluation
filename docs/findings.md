@@ -1,5 +1,10 @@
 # Findings: Steam vs Google Play (small-scale retrieval test)
 
+> **Update, milestone 2.** Two statements below are superseded by
+> [eda-findings.md](eda-findings.md): (1) the suggestion that the library cuts
+> text at about 500 characters is not supported by its source code; (2) short
+> and non-English reviews are flagged, not filtered, at this stage.
+
 Run date: 2026-12-20 UTC (about 02:00 UTC), from a personal Mac on a home network.
 Per app: 5 pages, newest-first, two back-to-back runs. Steam used 100 reviews
 per page, Google Play 200 per page. Aggregate results are in `results/*.json`.

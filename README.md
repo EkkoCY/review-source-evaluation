@@ -12,8 +12,10 @@ source for a continuously running ingestion pipeline.
 | Test methodology | Written, see [docs/methodology.md](docs/methodology.md) |
 | Test harness (Steam, Google Play) | Written and run |
 | Live retrieval tests | Done (small scale), see [docs/findings.md](docs/findings.md) |
-| Recommendation | Provisional: Google Play, conditional on ToS review and a depth/stability test |
-| Database / schema design | Deliberately deferred until the source is chosen |
+| Recommendation | Google Play, agreed for the pilot. Usage conditions of the unofficial route still apply |
+| Larger collection (10,000-20,000 reviews) | Done: 19,600 reviews, 21 apps, 2026-12-30 |
+| Exploratory data analysis | Done, see [docs/eda-findings.md](docs/eda-findings.md), [docs/eda-tables.md](docs/eda-tables.md) and [docs/eda-methodology.md](docs/eda-methodology.md) |
+| Database / schema design | Deferred; to be informed by the EDA findings |
 
 ## What is being compared
 
@@ -38,6 +40,21 @@ Outputs:
 - `results/*.json`: aggregate metrics per app (committed). No review text, no user names, no author IDs.
 - `data/*.jsonl`: raw records for local inspection only. **Git-ignored; never commit.**
 
+## Milestone 2: larger collection and EDA
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q tests                  # offline, synthetic responses
+python src/pipeline/check_timestamps.py    # offline timezone check
+python src/pipeline/collect.py --smoke     # 2 apps, 1 page each
+python src/pipeline/collect.py             # full plan, about 19,600 reviews
+python src/pipeline/eda.py                 # analyses the latest run
+```
+
+If a collection stops on errors, it prints a `--resume <run_id>` command.
+`data/raw/<run_id>/` is never modified after collection; cleaned data goes to
+`data/processed/<run_id>/`. Both are git-ignored. Committed outputs are aggregate only.
+
 ## Data and privacy rules
 
 - No credentials, API keys, raw review datasets, or personal information in this repository.
@@ -46,8 +63,11 @@ Outputs:
 ## Layout
 
 ```
-config/test_plan.json     apps and page counts to test
+config/test_plan.json     milestone 1: apps and page counts to test
+config/collection_plan.json  milestone 2: apps, depth, language probe
 src/probe/                probe scripts and metric helpers
+src/pipeline/             collection, processing, EDA, timestamp check
+tests/                    offline tests on synthetic responses
 docs/                     shortlist, methodology, findings
 results/                  aggregate result summaries (committed)
 data/                     raw records (git-ignored)
